@@ -22,8 +22,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.compose.ui.window.Dialog
-import com.example.graphqldemo.domain.DetailedCountry
 import com.example.graphqldemo.domain.SimpleCountry
 
 
@@ -107,51 +105,3 @@ private fun CountryItem(
     }
 }
 
-@Composable
- fun CountryDialog(
-     country : DetailedCountry,
-     onDismiss: ()-> Unit,
-     modifier: Modifier = Modifier
- ) {
-    Dialog(
-        onDismissRequest = onDismiss
-    ) {
-        Column(
-            modifier = modifier
-                .width(300.dp)
-        ) {
-            Text(
-                text = "${country.emoji} ",
-                fontSize = 150.sp,
-                modifier = Modifier.align(Alignment.CenterHorizontally)
-            )
-            Spacer(modifier = Modifier.width(16.dp))
-            Text(
-                text = "Continent: ${country.continent} ${country.code}",
-                fontSize = 14.sp
-            )
-            Spacer(modifier = Modifier.width(16.dp))
-            Text(
-                text = "Country: ${country.name}",
-                fontSize = 14.sp
-            )
-            Spacer(modifier = Modifier.width(16.dp))
-            Text(
-                text = "Capital: ${country.capital}",
-                fontSize = 14.sp
-            )
-            Spacer(modifier = Modifier.width(16.dp))
-            Text(
-                text = "Currency: ${country.currency}",
-                fontSize = 14.sp
-            )
-            Spacer(modifier = Modifier.width(16.dp))
-            Text(
-                text = "Language: ${country.languages}",
-                fontSize = 14.sp
-            )
-            Spacer(modifier = Modifier.width(16.dp))
-
-        }
-    }
-}

@@ -11,7 +11,6 @@ import com.example.graphqldemo.presentation.CountriesViewModel
 import com.example.graphqldemo.ui.theme.GraphQLDemoTheme
 import dagger.hilt.android.AndroidEntryPoint
 
-
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
 
